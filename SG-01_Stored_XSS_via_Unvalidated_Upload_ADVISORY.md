@@ -1,7 +1,5 @@
 # Stored Cross-Site Scripting via Unvalidated File Upload in Smart Gallery
 
-**Status:** Private draft. Do not publish until the vendor has responded or the agreed disclosure window has ended.
-
 **Vendor:** Projectworlds (publisher of the "Smart Gallery" sample project)
 **Product:** Smart Gallery (Django photo gallery)
 **Affected version:** Archive `smart_gallery.zip` as distributed (source reviewed; framework Django 5.0.2). No application version string exists in the source.
